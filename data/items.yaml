@@ -1,0 +1,305 @@
+# 清单数据。README.md 和 README.en.md 都由 scripts/build_readme.py 从这里生成。
+# 每个分类里按星标数从高到低排列；pin: true 的排第一，其他不在 GitHub 上的条目（url）排在最后。
+# hosted: true 表示要用云服务（需要账号或 API）；name 可以覆盖显示名。
+# 收录前每个仓库都用 lurescan 扫过，见 README 的“关于钓鱼仓库”。
+
+paths:
+  - zh: "让 AI 在 Blender 里建模"
+    en: "Let AI model in Blender"
+    items: [ahujasid/mcp-for-blender, EL4CTEO/blender-skills, elithril/blender-kiln]
+  - zh: "设计能 3D 打印的零件"
+    en: "Design parts you can 3D print"
+    items: [earthtojake/text-to-cad, Kai-Jungsthoefel/SOMA, codeofaxel/Kiln]
+  - zh: "一张图变 3D 模型，在自己电脑上跑"
+    en: "Turn a picture into a 3D model on your own machine"
+    items: [lightningpixel/modly, microsoft/TRELLIS.2, Tencent-Hunyuan/Hunyuan3D-2.1]
+  - zh: "用 AI 做游戏"
+    en: "Make a game with AI"
+    items: [CoplayDev/unity-mcp, hi-godot/godot-ai, VAST-AI-Research/UniRig, Bingeljell/image-to-3dlab]
+  - zh: "给自己的 agent 一个轻量建模引擎"
+    en: "Give your own agent a lightweight modeling engine"
+    items: [wrong-nebula/sculta, PhySpace/SimpleCADAPI, codepawl/crucible]
+  - zh: "研究 AI 怎么建模"
+    en: "Research how AI models in 3D"
+    items: [SadilKhan/Text2CAD, richard-guyunqi/BlenderGym-Open, filaPro/cad-recode]
+
+categories:
+  - id: agents
+    zh: "给 agent 用的建模引擎"
+    en: "Modeling engines built for agents"
+    intro_zh: "不用打开 Blender 这类大软件，agent 直接调用命令行、MCP 或 SDK 建模，结果是能改的代码或参数。"
+    intro_en: "Agents model through a CLI, MCP server or SDK instead of driving a full desktop app, and the result stays editable as code or parameters."
+    items:
+      - repo: wrong-nebula/sculta
+        zh: "纯 Rust 写的无界面 3D 建模引擎，原生版约 1.7 MB、WASM 版约 0.8 MB，提供命令行、WASM 和 MCP 三种用法，可以导出 STEP、3MF、glTF。"
+        en: "A headless pure-Rust 3D modeling engine (about 1.7 MB native, 0.8 MB WASM) with a CLI, WASM build and MCP server; exports STEP, 3MF and glTF."
+      - repo: img2threejs/img2threejs
+        zh: "把参考图变成 GLB 模型：默认只用代码写出程序化的 Three.js 模型；接上图生 3D 服务和 Blender 后可以出带贴图的写实模型（这条路线要付费的 Tripo 账号）。"
+        en: "Turns a reference image into a GLB model: code-only procedural Three.js by default, or a textured model through an image-to-3D service and Blender (the textured path needs a paid Tripo account)."
+      - repo: codepawl/crucible
+        zh: "网页实时 3D 引擎，自带 MCP 服务：agent 负责几何、灯光、检查和导出，设计师掌控构图和材质，适合做体积受限的网页嵌入（原名 67js）。"
+        en: "A realtime 3D engine for the web with an MCP server: agents handle geometry, lighting, checks and exports while designers keep control of framing and materials (formerly 67js)."
+      - repo: scenario-labs/skills
+        hosted: true
+        zh: "Scenario 的 agent 技能：通过 Scenario MCP 生成图片、视频、贴图、天空盒和 3D 资产；另有一批技能直接驱动本机的 Blender、Maya、Unreal、Unity、Godot。"
+        en: "Scenario's agent skills for images, video, textures, skyboxes and 3D assets through the Scenario MCP server, plus expert skills that drive local Blender, Maya, Unreal, Unity and Godot."
+      - repo: PhySpace/SimpleCADAPI
+        zh: "为 agent 设计的参数化 CAD SDK：基于 OpenCASCADE 的 C++ 内核打包在 pip 里，一条命令装好，改一个参数只重算受影响的部分，自带给 agent 的技能。"
+        en: "A parametric CAD SDK designed for agents, with a native OpenCASCADE kernel inside the pip wheel, incremental rebuilds when a parameter changes, and a bundled skill."
+      - repo: SpatiaOS/Procedura
+        zh: "把文字或参考图变成能编辑的 3D 模型：一次做一个零件，检查后再改，最后加材质并导出能动的部件；通过 MCP 在 Codex、Claude Code 里用当前会话的模型，不用另配 API key。"
+        en: "Turns text or a reference image into an editable 3D model one part at a time, then adds materials and exports moving parts; runs inside Codex or Claude Code over MCP with the session's own model."
+      - repo: rtmandreyev/construct
+        zh: "让 agent 先把一个物体查清楚：每个零件叫什么、真实尺寸、怎么装配和活动、哪些是量出来的哪些是猜的，写成一份可检查的描述，再确定地生成模型；多个物体可以拼成房间或关卡。"
+        en: "Has the agent research an object into one checked description of named parts at real sizes, how they fit and move, and how each is known, then builds it deterministically; constructs combine into rooms or levels."
+
+  - id: blender
+    zh: "Blender × AI"
+    en: "Blender × AI"
+    intro_zh: "让 Claude、Codex 这类助手直接操作你打开的 Blender，或在后台跑 Blender 脚本。这一类钓鱼仓库最多，下载插件前请先看下面的“关于钓鱼仓库”。"
+    intro_en: "Let assistants such as Claude or Codex work in the Blender you have open, or run Blender in the background. This is where most lure repos are, so read the note on lure repos below before downloading an add-on."
+    items:
+      - url: https://www.blender.org/lab/mcp-server/
+        name: "Blender Lab MCP Server"
+        pin: true
+        zh: "Blender 官方（Blender Lab）出的 MCP 服务，也是 Claude 里 Blender 连接器背后的那个；侧重读场景、查文档、调试和写脚本，需要 Blender 5.1 以上。"
+        en: "The official MCP server from Blender Lab and the one behind Claude's Blender connector; aimed at scene analysis, docs, debugging and scripting. Needs Blender 5.1 or newer."
+      - repo: ahujasid/mcp-for-blender
+        zh: "最早也最流行的社区版 Blender MCP（原名 blender-mcp）：装一个插件，让任意大模型操作正在运行的 Blender。"
+        en: "The original and most popular community Blender MCP (formerly blender-mcp): one add-on lets any LLM control a running Blender."
+      - repo: arjun988/blender-skills
+        zh: "90 多个 Blender 专项技能，给 Cursor、Claude Code、Kiro、Codex 用，通过 Blender MCP 执行。"
+        en: "Over 90 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, executed through a Blender MCP server."
+      - repo: EL4CTEO/blender-skills
+        zh: "28 个在真实 Blender 里测过的技能，覆盖建模、UV、贴图、烘焙、绑骨、动画、布料毛发、渲染和导出；有 MCP 时操作你打开的 Blender，没有时在后台跑。"
+        en: "28 Blender skills tested in a real Blender, covering modeling, UVs, texturing, baking, rigging, animation, cloth and hair, rendering and export; works with or without a Blender MCP server."
+      - repo: EL4CTEO/rust-blender-mcp
+        zh: "Rust 写的 Blender MCP：21 个带类型的工具，一次最多批量执行 200 个，每次改动是一个可撤销的事务，失败自动回滚，还能渲染多角度图让模型自己看结果。"
+        en: "A Blender MCP server in Rust with 21 typed tools, batches of up to 200 calls, every change as one undoable transaction with rollback, and multi-angle renders the model can inspect."
+      - repo: scenario-labs/blender-plugin
+        hosted: true
+        zh: "在 Blender 视口里调用 Scenario 生成图片、视频、3D 和 PBR 材质。"
+        en: "Scenario inside the Blender viewport: AI images, video, 3D and PBR materials."
+      - repo: sixtysevenlf/dsh-blender-plugin
+        zh: "把 DeepSeek Harness（DSH）接到 Blender：agent 在你看着的 Blender 里检查场景、执行 Python、截视口图并验证结果，没有界面时也能后台跑；有中文文档。"
+        en: "Connects DeepSeek Harness to Blender so an agent can inspect, script, screenshot and verify scenes in a live Blender session, with headless jobs as a fallback; Chinese docs included."
+      - repo: mifsopo1/MifBlender
+        zh: "免费的 Blender MCP 服务和插件，741 个带类型检查的工具，商用也免费、不用注册，全部在本机运行，`uvx` 一条命令装好。"
+        en: "A free Blender MCP server and add-on with 741 typed, checked tools, free for commercial use, no account, everything local, set up with one `uvx` command."
+      - repo: elithril/blender-kiln
+        zh: "建立在 Blender MCP 上的 Claude Code 技能：描述一个物体或给一张照片，按“找参考、建模、清理、用 CC0 扫描贴图、优化、校验、导出”的流程做出干净的模型。"
+        en: "A Claude Code skill on top of a Blender MCP server that turns a description or photo into a clean model through sourcing, modeling, cleanup, CC0 scan texturing, optimization, validation and export."
+
+  - id: cad
+    zh: "AI 做 CAD 和产品设计"
+    en: "AI for CAD and product design"
+    intro_zh: "要精确尺寸、要能加工的零件，适合让 AI 写参数化代码（CadQuery、build123d、OpenSCAD）或操作 FreeCAD、AutoCAD、Fusion 这类 CAD 软件。"
+    intro_en: "For parts that need exact dimensions and can be manufactured, have the AI write parametric code (CadQuery, build123d, OpenSCAD) or drive CAD software such as FreeCAD, AutoCAD and Fusion."
+    items:
+      - repo: earthtojake/text-to-cad
+        zh: "让 AI 设计实物产品：一行命令把插件装进你电脑上的各个 agent 应用，agent 把零件或装配体写成 Python 脚本，运行后生成模型。"
+        en: "Design physical products with AI: one command installs the plugin into the agent apps on your machine, and the agent writes parts or assemblies as Python scripts that build the model."
+      - repo: CadQuery/cadquery
+        zh: "基于 OCCT 内核的 Python 参数化 CAD 库，很多 AI 建 CAD 的工具都让模型写 CadQuery 代码。"
+        en: "A Python parametric CAD library on the OCCT kernel and the code many AI CAD tools have the model write."
+      - repo: amagine-ai/Amagine3D
+        zh: "从硬件需求到可编辑的 3D 设计：给出产品描述、参考图和关键尺寸，围绕内部元件设计外壳和装配结构，输出可改的源码，并能导出 STEP、STL、3MF。"
+        en: "From hardware requirements to editable 3D designs: give a product description, references and key dimensions, and it designs the enclosure and assembly around the internal components as editable source, exportable to STEP, STL and 3MF."
+      - repo: Adam-CAD/CADAM
+        zh: "开源的文字生成 CAD 网页应用。"
+        en: "An open-source text-to-CAD web application."
+      - repo: build123d/build123d
+        zh: "另一个常用的 Python CAD 编程库，写法比 CadQuery 更接近普通 Python。"
+        en: "Another widely used Python CAD programming library, written in a more ordinary Python style than CadQuery."
+      - repo: neka-nat/freecad-mcp
+        zh: "FreeCAD 的 MCP 服务，让助手在 FreeCAD 里建模和读取模型。"
+        en: "An MCP server for FreeCAD, letting assistants create and inspect models in FreeCAD."
+      - repo: Pan-Chera/Multi-Agent-CAD
+        zh: "多 agent 分工的文字生成 CAD 框架（MAC）。"
+        en: "MAC, a decoupled multi-agent framework for text-to-CAD generation."
+      - repo: flowful-ai/cad-skill
+        zh: "Claude Code 技能：描述一个实物，Claude 写出 CadQuery 参数化脚本，导出 STL、渲染预览，再和你一起改到满意，主要面向 3D 打印。"
+        en: "A Claude Code skill that writes a parametric CadQuery script for a physical object, exports STL, renders previews and iterates with you, aimed at 3D printing."
+      - repo: ghbalf/freecad-ai
+        zh: "FreeCAD 里的 AI 助手工作台：对话生成并执行建模代码，有先审代码再执行的模式和 50 个结构化工具；仍是 alpha 版。"
+        en: "An AI assistant workbench for FreeCAD that generates and runs modeling code from chat, with a review-before-run mode and 50 structured tools; still alpha."
+      - repo: Kai-Jungsthoefel/SOMA
+        zh: "和 AI 一起做参数化建模的桌面应用：agent 写 CadQuery 代码，SOMA 生成模型给你看，你量尺寸、指出问题，agent 再改，每个版本都用 Git 保存。"
+        en: "A desktop app for parametric modeling with an agent: it writes CadQuery, SOMA builds and shows the result, you measure and point at problems, and every version is kept in Git."
+      - repo: U-C4N/Autocad-MCP
+        zh: "AutoCAD 的 MCP 服务，240 多个工具，让助手在 AutoCAD 里画图。"
+        en: "An AutoCAD MCP server with over 240 tools for drawing in AutoCAD."
+      - repo: zacharyfmarion/openscad-studio
+        zh: "带 AI 助手的 OpenSCAD 编辑器，有实时预览和多文件项目；网页版用 WebAssembly 在浏览器里跑，也有 macOS 版。"
+        en: "An OpenSCAD editor with an AI copilot, live preview and multi-file projects; runs in the browser with WebAssembly or as a macOS app."
+      - repo: emirmrkaljevic/mesh2cad
+        zh: "把简单机械零件的 STL、OBJ、PLY 网格转回可编辑的 CAD：输出 STEP 实体和尺寸都是命名参数的 CadQuery、OpenSCAD、FreeCAD 脚本，本地运行，也是 MCP 服务。"
+        en: "Converts STL, OBJ or PLY meshes of simple mechanical parts into editable CAD: a STEP solid plus CadQuery, OpenSCAD and FreeCAD scripts with named dimensions; local, and an MCP server."
+      - repo: faust-machines/fusion360-mcp-server
+        zh: "Autodesk Fusion 360 的 MCP 服务，配一个装在 Fusion 里的插件执行 CAD 操作；仍是 beta。"
+        en: "An MCP server for Autodesk Fusion 360 with an add-in that runs the CAD operations inside Fusion; still beta."
+      - repo: Kevoyuan/AgentSCAD
+        zh: "本地优先的 AI CAD 工作区：自然语言变成参数化 OpenSCAD，再用确定性的代码量尺寸、查碰撞和间隙，不靠模型看图自评；有中文文档。"
+        en: "A local-first AI CAD workspace that turns requests into parametric OpenSCAD and checks dimensions, collisions and clearances with deterministic code instead of the model grading itself."
+
+  - id: printing
+    zh: "AI × 3D 打印"
+    en: "AI × 3D printing"
+    intro_zh: "从模型到打印机：检查能不能打、修网格、切片、发送打印任务。"
+    intro_en: "From model to printer: printability checks, mesh repair, slicing and sending jobs."
+    items:
+      - repo: DMontgomery40/bambu-printer-mcp
+        zh: "拓竹（Bambu Lab）打印机的 MCP 服务：处理 STL，用 BambuStudio 或 OrcaSlicer 切片，再发送到打印机。"
+        en: "An MCP server for Bambu Lab printers: STL manipulation, slicing with BambuStudio or OrcaSlicer, and sending jobs."
+      - repo: codeofaxel/Kiln
+        zh: "3D 打印的开源 MCP 服务：agent 设计零件、检查能否打印、切片，再交给你自己的打印机；支持拓竹、Prusa、创想三维等，以及 OctoPrint、Klipper，每个版本都像 Git 一样保留。"
+        en: "An open-source MCP server for 3D printing: agents design a part, check it will print, slice it and send it to your own printer, with Bambu, Prusa, Creality, OctoPrint and Klipper support and Git-style version history."
+      - repo: GeekatplayStudio/Meshwright
+        zh: "3D 打印前的网格分析和修复：告诉你模型哪里有问题、做了什么修复、修完的测量结果，也提供 MCP 服务。"
+        en: "Mesh analysis and repair before printing that reports what is wrong, where, what it fixed and how the result measures; also an MCP server."
+      - repo: chartergroup/topopt
+        zh: "拓扑优化的 MCP 服务：从 STL、草图或文字描述出发，给出装在哪、受力在哪，算出能承受这些载荷的轻量形状并输出可打印的 STL，在本机运行。"
+        en: "A topology-optimization MCP server: start from an STL, a sketch or a description, set mounts and loads, and get a light printable STL that carries them; runs locally."
+
+  - id: generate
+    zh: "图生 3D、文生 3D"
+    en: "Image-to-3D and text-to-3D"
+    intro_zh: "输入一张图或一句话，直接生成网格和贴图。适合游戏道具、角色和概念模型，不适合要精确尺寸的零件。"
+    intro_en: "Generate a mesh and textures from a picture or a sentence. Good for game props, characters and concept models, not for parts that need exact dimensions."
+    items:
+      - repo: Tencent-Hunyuan/Hunyuan3D-2
+        zh: "腾讯混元 3D 2.0：先生成形状再生成贴图的高精度 3D 资产模型。"
+        en: "Tencent Hunyuan3D 2.0, a high-resolution 3D asset generator that creates the shape first and then the texture."
+      - repo: microsoft/TRELLIS
+        zh: "微软 TRELLIS：用结构化 3D 隐变量从图或文字生成 3D 资产，可输出网格、高斯和辐射场。"
+        en: "Microsoft TRELLIS, which generates 3D assets from images or text through structured 3D latents, as meshes, Gaussians or radiance fields."
+      - repo: microsoft/TRELLIS.2
+        zh: "TRELLIS 第二代，换成更紧凑的原生结构化隐变量，生成精度更高。"
+        en: "The second generation of TRELLIS, built on native and compact structured latents for higher-fidelity output."
+      - repo: lightningpixel/modly
+        zh: "本地图生 3D 桌面应用：用开源模型在你自己的显卡上把照片变成 3D 模型，支持 Windows、Linux 和 Apple Silicon Mac。"
+        en: "A desktop app that turns photos into 3D models with open models on your own GPU, for Windows, Linux and Apple Silicon Macs."
+      - repo: VAST-AI-Research/TripoSR
+        zh: "VAST 和 Stability AI 的单图快速重建模型，几秒内从一张图出网格。"
+        en: "VAST and Stability AI's fast single-image reconstruction model that produces a mesh from one image in seconds."
+      - repo: Tencent-Hunyuan/Hunyuan3D-2.1
+        zh: "混元 3D 2.1：从图片生成带 PBR 材质、能直接进生产流程的 3D 资产。"
+        en: "Hunyuan3D 2.1, which generates 3D assets with production-ready PBR materials from images."
+      - repo: Tencent-Hunyuan/HunyuanWorld-1.0
+        zh: "混元世界模型：从文字或图片生成可以漫游、可以交互的 3D 场景。"
+        en: "Generates explorable, interactive 3D worlds from words or pixels."
+      - repo: VAST-AI-Research/TripoSG
+        zh: "VAST 用大规模整流流模型做的高保真 3D 形状生成。"
+        en: "VAST's high-fidelity 3D shape synthesis with a large rectified-flow model."
+      - repo: Stability-AI/stable-fast-3d
+        zh: "Stability AI 的单图生成 3D：约半秒输出已展好 UV、带贴图的网格。"
+        en: "Stability AI's single-image-to-3D model that outputs a UV-unwrapped, textured mesh in about half a second."
+      - repo: Bingeljell/image-to-3dlab
+        name: "AssetFurnace"
+        zh: "一句话生成绑好骨、能动的游戏角色，在你自己的 Apple Silicon Mac 或 NVIDIA 电脑上跑，并记录每个资产的许可证；没有好显卡可以用付费云端版，应用本身免费开源。"
+        en: "One sentence in, a rigged and animated game character out, on your own Apple Silicon Mac or NVIDIA PC, with each asset's licence recorded; an optional paid cloud exists, the app stays free and open source."
+      - repo: Roblox/cube
+        zh: "Roblox 的 3D 基础模型；2026 年 5 月发布的 CubePart 可以按你定义的零件结构生成和控制每个部件。"
+        en: "Roblox's foundation model for 3D; CubePart (May 2026) generates objects with part-level control from a parts schema you define."
+      - repo: visualbruno/ComfyUI-Trellis2
+        zh: "在 ComfyUI 里用 TRELLIS.2 的节点。"
+        en: "ComfyUI nodes for TRELLIS.2."
+      - repo: pwilkin/trellis.cpp
+        zh: "TRELLIS.2 图生 3D 的 C++/GGML 实现，支持 CUDA 和 Vulkan，自带常驻 HTTP 服务。"
+        en: "TRELLIS.2 image-to-3D in C++/GGML with CUDA and Vulkan and a resident HTTP server."
+      - repo: yoslo59/TRELLIS-Studio
+        zh: "基于 TRELLIS.2 和 UniRig 的本地 3D 资产工作室：生成角色、道具和建筑，调材质、绑骨，再导出到 Blender、Unity、Unreal；有 Windows 安装包。"
+        en: "A local 3D asset studio built on TRELLIS.2 and UniRig: generate characters, props and architecture, refine and rig them, and export to Blender, Unity or Unreal; ships a Windows installer."
+
+  - id: engines
+    zh: "游戏引擎 × AI"
+    en: "Game engines × AI"
+    intro_zh: "让助手直接在 Unity、Godot、Unreal 编辑器里搭场景、写脚本、跑测试。"
+    intro_en: "Let assistants build scenes, write scripts and run tests inside the Unity, Godot and Unreal editors."
+    items:
+      - repo: CoplayDev/unity-mcp
+        zh: "Unity 编辑器和 AI 助手之间的 MCP 桥，让模型管理资源、场景和脚本。"
+        en: "An MCP bridge between AI assistants and the Unity Editor for managing assets, scenes and scripts."
+      - repo: Coding-Solo/godot-mcp
+        zh: "Godot 的 MCP 服务：启动编辑器、运行项目、读取调试输出。"
+        en: "An MCP server for Godot that launches the editor, runs projects and captures debug output."
+      - repo: nexu-io/opengame
+        zh: "游戏 agent：让 Claude Code、Codex 或 DeepSeek 驱动 Unity、Unreal 做 3D 游戏和小游戏，带 25 个可玩模板。"
+        en: "A game agent that has Claude Code, Codex or DeepSeek drive Unity and Unreal to build 3D games and mini-games, with 25 playable templates."
+      - repo: IvanMurzak/Unity-MCP
+        zh: "Unity 的 AI 技能、MCP 工具和命令行，覆盖开发和测试的完整循环。"
+        en: "AI skills, MCP tools and a CLI for Unity covering the full develop-and-test loop."
+      - repo: hi-godot/godot-ai
+        zh: "连接正在运行的 Godot 编辑器，46 个工具、120 多种操作：搭场景、改节点和脚本、接信号、配 UI、材质、动画和粒子；需要 Godot 4.7 以上。"
+        en: "Connects MCP clients to a live Godot editor with 46 tools and 120+ operations for scenes, nodes, scripts, signals, UI, materials, animation and particles; needs Godot 4.7+."
+      - repo: chongdashu/unreal-mcp
+        zh: "较早的 Unreal Engine MCP，让 Cursor、Claude Desktop 用自然语言操作 Unreal。"
+        en: "An early Unreal Engine MCP server letting Cursor or Claude Desktop control Unreal in natural language."
+      - repo: ChiR24/Unreal_mcp
+        zh: "功能更全的 Unreal Engine MCP 服务，一直在更新。"
+        en: "A more comprehensive, actively maintained Unreal Engine MCP server."
+      - repo: genex-games/genex-desktop
+        zh: "AI 原生的游戏开发桌面应用：agent 自己配好 Unreal、Unity 或 Godot，做游戏并自己试玩；还很早期，Windows 版是预览。"
+        en: "A desktop app for AI-native game dev where agents set up Unreal, Unity or Godot, build the game and play-test it; early, with a Windows preview."
+
+  - id: animation
+    zh: "绑骨和动作"
+    en: "Rigging and motion"
+    intro_zh: "给生成的模型装骨骼，或从视频里提取动作。"
+    intro_en: "Rig generated models or pull motion from video."
+    items:
+      - repo: VAST-AI-Research/UniRig
+        zh: "一个模型给人物、动物、各种形状的模型自动装骨骼（SIGGRAPH 2025）。"
+        en: "One model that rigs diverse characters, creatures and shapes automatically (SIGGRAPH 2025)."
+      - repo: zju3dv/GVHMR
+        zh: "浙大的视频人体动作恢复：从普通视频里还原世界坐标下的人体动作。"
+        en: "Recovers world-grounded human motion from ordinary video, from Zhejiang University."
+      - repo: squall01337/mixamo-llm-mocap
+        zh: "把固定机位的视频（实拍或 AI 生成）变成 Mixamo 角色的动画，不用动捕服，支持两个人对打，每一步都能让 agent 脚本化执行。"
+        en: "Turns a locked-camera video, filmed or AI-generated, into clean animation on Mixamo characters, including two fighters, with every stage scriptable by an agent."
+
+  - id: research
+    zh: "基准、数据集和参考"
+    en: "Benchmarks, datasets and references"
+    intro_zh: "衡量 AI 建模能力的基准和数据集，以及给 agent 参考的程序化图形资料。"
+    intro_en: "Benchmarks and datasets that measure AI modeling, plus procedural graphics references for agents."
+    items:
+      - repo: gokayfem/glsl-studies
+        zh: "547 个 WebGL2 程序化图形 GLSL 示例，从编织布料、动物毛发到地形和大气光学，每个都有源码和渲染图，适合给写着色器的 agent 当参考。"
+        en: "547 procedural GLSL studies for WebGL2, from woven cloth and fur to terrain and atmospheric optics, each with source and a preview; a handy reference for agents writing shaders."
+      - repo: SadilKhan/Text2CAD
+        zh: "从文字生成按步骤建模的 CAD 序列，提示词从新手到专家分级（NeurIPS 2024 Spotlight）。"
+        en: "Generates sequential CAD designs from text prompts graded from beginner to expert (NeurIPS 2024 Spotlight)."
+      - repo: filaPro/cad-recode
+        zh: "从点云反推出 CAD 代码（ICCV 2025）。"
+        en: "Reverse-engineers CAD code from point clouds (ICCV 2025)."
+      - repo: Text-to-CadQuery/Text-to-CadQuery
+        zh: "让大模型直接从文字写出可运行的 CadQuery 程序：约 17.6 万条脚本的数据集、微调模型和 B-rep 校验流程（IEEE T-ASE 2026）。"
+        en: "Generates executable CadQuery programs straight from text, with a dataset of about 176K scripts, fine-tuned models and a B-rep validation pipeline (IEEE T-ASE 2026)."
+      - repo: richard-guyunqi/BlenderGym-Open
+        zh: "BlenderGym：考视觉语言模型系统能不能在 Blender 里完成 3D 图形编辑任务的基准（CVPR 2025 Highlight）。"
+        en: "BlenderGym, a benchmark for vision-language model systems on 3D graphics editing in Blender (CVPR 2025 Highlight)."
+      - url: https://arxiv.org/abs/2606.01057
+        name: "3DCodeBench"
+        zh: "Google 和南加大的程序化建模基准：考 12 个视觉语言模型把文字和图片变成 Blender 建模代码的能力，附 2.6 万组“提示、代码、3D 物体”数据。"
+        en: "A benchmark from Google and USC testing 12 vision-language models on turning text and images into Blender modeling code, with 26K prompt, code and 3D object triplets."
+
+related:
+  - repo: agmmnn/awesome-blender
+    zh: "最全的 Blender 插件、AI/MCP 工具和教程合集。"
+    en: "The largest list of Blender add-ons, AI/MCP tools and tutorials."
+  - repo: zhuyansen/awesome-3d-skills
+    zh: "让 agent 在 Blender、Unity、Godot、Unreal 里工作的 MCP 和技能合集。"
+    en: "MCP servers and skills for agents working in Blender, Unity, Godot and Unreal."
+  - repo: mlightcad/awesome-cad-agent
+    zh: "开源 CAD MCP、AI agent 和技能合集。"
+    en: "Open-source CAD MCP servers, agents and skills."
+  - repo: mlightcad/awesome-cad
+    zh: "开源 CAD 软件和库的合集。"
+    en: "Open-source CAD software and libraries."
+  - repo: hzxie/Awesome-3D-Scene-Generation
+    zh: "3D 场景生成论文合集（IJCV 2026）。"
+    en: "3D scene generation papers (IJCV 2026)."
+  - repo: DU8866-nice/lurescan
+    zh: "下载前检查一个 GitHub 仓库是不是钓鱼诱饵，本清单收录前用它扫过每个仓库（本清单作者的项目）。"
+    en: "Checks whether a GitHub repo is a malware lure before you run anything; every repo here was scanned with it (by the author of this list)."

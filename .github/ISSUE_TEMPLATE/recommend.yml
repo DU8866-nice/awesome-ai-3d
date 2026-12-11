@@ -1,0 +1,41 @@
+name: 推荐项目 / Recommend a project
+description: 推荐一个用 AI 做 3D 的项目 / Suggest a project for making 3D with AI
+title: "[推荐] "
+labels: ["recommendation"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址 / Repository
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 / Category
+      options:
+        - 给 agent 用的建模引擎 / Modeling engines built for agents
+        - Blender × AI
+        - AI 做 CAD 和产品设计 / AI for CAD and product design
+        - AI × 3D 打印 / AI × 3D printing
+        - 图生 3D、文生 3D / Image-to-3D and text-to-3D
+        - 游戏引擎 × AI / Game engines × AI
+        - 绑骨和动作 / Rigging and motion
+        - 基准、数据集和参考 / Benchmarks, datasets and references
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 推荐理由 / Why
+      description: 它做什么？是开源的还是要用云服务？ / What does it do? Open source or hosted?
+    validations:
+      required: true
+  - type: checkboxes
+    id: source
+    attributes:
+      label: 源码 / Source code
+      options:
+        - label: 仓库里有真实的源码，不只是安装包 / The repo contains real source code, not just an installer
+          required: true
