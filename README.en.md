@@ -12,7 +12,7 @@ Getting models to make 3D directly is one of the fastest-growing areas on GitHub
 
 The tools take two routes. One has the AI write modeling code (CadQuery, OpenSCAD, Blender Python), which keeps dimensions exact and the result editable and manufacturable. The other uses image-to-3D models to produce meshes and textures directly, which suits game props and characters. This list groups them by what you want to do, says what each one does, and flags hosted services, new projects and repos that haven't been updated in a while.
 
-66 projects · star counts refreshed 2026-12-11
+66 projects · star counts refreshed 2026-12-14
 
 ## Contents
 
@@ -59,13 +59,13 @@ Every repo in this list was scanned with [lurescan](https://github.com/DU8866-ni
 
 Agents model through a CLI, MCP server or SDK instead of driving a full desktop app, and the result stays editable as code or parameters.
 
-- **[img2threejs](https://github.com/img2threejs/img2threejs)** — Turns a reference image into a GLB model: code-only procedural Three.js by default, or a textured model through an image-to-3D service and Blender (the textured path needs a paid Tripo account). <sub>⭐ 23k · updated 2026-12</sub>
-- **[sculta](https://github.com/wrong-nebula/sculta)** 🆕 — A headless pure-Rust 3D modeling engine (about 1.7 MB native, 0.8 MB WASM) with a CLI, WASM build and MCP server; exports STEP, 3MF and glTF. <sub>⭐ 17.9k · updated 2026-12</sub>
-- **[scenario-labs/skills](https://github.com/scenario-labs/skills)** ☁️ — Scenario's agent skills for images, video, textures, skyboxes and 3D assets through the Scenario MCP server, plus expert skills that drive local Blender, Maya, Unreal, Unity and Godot. <sub>⭐ 5k · updated 2026-12</sub>
+- **[sculta](https://github.com/wrong-nebula/sculta)** 🆕 — A headless pure-Rust 3D modeling engine (about 1.7 MB native, 0.8 MB WASM) with a CLI, WASM build and MCP server; exports STEP, 3MF and glTF. <sub>⭐ 25.9k · updated 2026-12</sub>
+- **[img2threejs](https://github.com/img2threejs/img2threejs)** — Turns a reference image into a GLB model: code-only procedural Three.js by default, or a textured model through an image-to-3D service and Blender (the textured path needs a paid Tripo account). <sub>⭐ 23.2k · updated 2026-12</sub>
+- **[scenario-labs/skills](https://github.com/scenario-labs/skills)** ☁️ — Scenario's agent skills for images, video, textures, skyboxes and 3D assets through the Scenario MCP server, plus expert skills that drive local Blender, Maya, Unreal, Unity and Godot. <sub>⭐ 5.1k · updated 2026-12</sub>
 - **[crucible](https://github.com/codepawl/crucible)** — A realtime 3D engine for the web with an MCP server: agents handle geometry, lighting, checks and exports while designers keep control of framing and materials (formerly 67js). <sub>⭐ 1.2k · updated 2026-12</sub>
 - **[Procedura](https://github.com/SpatiaOS/Procedura)** — Turns text or a reference image into an editable 3D model one part at a time, then adds materials and exports moving parts; runs inside Codex or Claude Code over MCP with the session's own model. <sub>⭐ 509 · updated 2026-10</sub>
-- **[construct](https://github.com/rtmandreyev/construct)** 🆕 — Has the agent research an object into one checked description of named parts at real sizes, how they fit and move, and how each is known, then builds it deterministically; constructs combine into rooms or levels. <sub>⭐ 211 · updated 2026-11</sub>
-- **[SimpleCADAPI](https://github.com/PhySpace/SimpleCADAPI)** — A parametric CAD SDK designed for agents, with a native OpenCASCADE kernel inside the pip wheel, incremental rebuilds when a parameter changes, and a bundled skill. <sub>⭐ 208 · updated 2026-12</sub>
+- **[construct](https://github.com/rtmandreyev/construct)** 🆕 — Has the agent research an object into one checked description of named parts at real sizes, how they fit and move, and how each is known, then builds it deterministically; constructs combine into rooms or levels. <sub>⭐ 213 · updated 2026-12</sub>
+- **[SimpleCADAPI](https://github.com/PhySpace/SimpleCADAPI)** — A parametric CAD SDK designed for agents, with a native OpenCASCADE kernel inside the pip wheel, incremental rebuilds when a parameter changes, and a bundled skill. <sub>⭐ 209 · updated 2026-12</sub>
 
 <a id="cat-blender"></a>
 ## Blender × AI
@@ -73,45 +73,45 @@ Agents model through a CLI, MCP server or SDK instead of driving a full desktop 
 Let assistants such as Claude or Codex work in the Blender you have open, or run Blender in the background. This is where most lure repos are, so read the note on lure repos below before downloading an add-on.
 
 - **[Blender Lab MCP Server](https://www.blender.org/lab/mcp-server/)** — The official MCP server from Blender Lab and the one behind Claude's Blender connector; aimed at scene analysis, docs, debugging and scripting. Needs Blender 5.1 or newer.
-- **[mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** — The original and most popular community Blender MCP (formerly blender-mcp): one add-on lets any LLM control a running Blender. <sub>⭐ 38.3k · updated 2026-12</sub>
-- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** — Over 90 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, executed through a Blender MCP server. <sub>⭐ 6.8k · updated 2026-12</sub>
-- **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** 🆕 — 28 Blender skills tested in a real Blender, covering modeling, UVs, texturing, baking, rigging, animation, cloth and hair, rendering and export; works with or without a Blender MCP server. <sub>⭐ 5.6k · updated 2026-12</sub>
+- **[mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** — The original and most popular community Blender MCP (formerly blender-mcp): one add-on lets any LLM control a running Blender. <sub>⭐ 39k · updated 2026-12</sub>
+- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** — Over 90 specialist Blender skills for Cursor, Claude Code, Kiro and Codex, executed through a Blender MCP server. <sub>⭐ 7.8k · updated 2026-12</sub>
+- **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** — 28 Blender skills tested in a real Blender, covering modeling, UVs, texturing, baking, rigging, animation, cloth and hair, rendering and export; works with or without a Blender MCP server. <sub>⭐ 6k · updated 2026-12</sub>
 - **[dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin)** — Connects DeepSeek Harness to Blender so an agent can inspect, script, screenshot and verify scenes in a live Blender session, with headless jobs as a fallback; Chinese docs included. <sub>⭐ 2.5k · updated 2026-12</sub>
 - **[scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin)** ☁️ — Scenario inside the Blender viewport: AI images, video, 3D and PBR materials. <sub>⭐ 2k · updated 2026-12</sub>
-- **[rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** 🆕 — A Blender MCP server in Rust with 21 typed tools, batches of up to 200 calls, every change as one undoable transaction with rollback, and multi-angle renders the model can inspect. <sub>⭐ 1.2k · updated 2026-12</sub>
-- **[MifBlender](https://github.com/mifsopo1/MifBlender)** 🆕 — A free Blender MCP server and add-on with 741 typed, checked tools, free for commercial use, no account, everything local, set up with one `uvx` command. <sub>⭐ 322 · updated 2026-12</sub>
-- **[blender-kiln](https://github.com/elithril/blender-kiln)** — A Claude Code skill on top of a Blender MCP server that turns a description or photo into a clean model through sourcing, modeling, cleanup, CC0 scan texturing, optimization, validation and export. <sub>⭐ 268 · updated 2026-11</sub>
+- **[rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** 🆕 — A Blender MCP server in Rust with 21 typed tools, batches of up to 200 calls, every change as one undoable transaction with rollback, and multi-angle renders the model can inspect. <sub>⭐ 1.5k · updated 2026-12</sub>
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** 🆕 — A free Blender MCP server and add-on with 741 typed, checked tools, free for commercial use, no account, everything local, set up with one `uvx` command. <sub>⭐ 362 · updated 2026-12</sub>
+- **[blender-kiln](https://github.com/elithril/blender-kiln)** — A Claude Code skill on top of a Blender MCP server that turns a description or photo into a clean model through sourcing, modeling, cleanup, CC0 scan texturing, optimization, validation and export. <sub>⭐ 271 · updated 2026-11</sub>
 
 <a id="cat-cad"></a>
 ## AI for CAD and product design
 
 For parts that need exact dimensions and can be manufactured, have the AI write parametric code (CadQuery, build123d, OpenSCAD) or drive CAD software such as FreeCAD, AutoCAD and Fusion.
 
-- **[text-to-cad](https://github.com/earthtojake/text-to-cad)** — Design physical products with AI: one command installs the plugin into the agent apps on your machine, and the agent writes parts or assemblies as Python scripts that build the model. <sub>⭐ 28.5k · updated 2026-12</sub>
+- **[text-to-cad](https://github.com/earthtojake/text-to-cad)** — Design physical products with AI: one command installs the plugin into the agent apps on your machine, and the agent writes parts or assemblies as Python scripts that build the model. <sub>⭐ 28.8k · updated 2026-12</sub>
 - **[cadquery](https://github.com/CadQuery/cadquery)** — A Python parametric CAD library on the OCCT kernel and the code many AI CAD tools have the model write. <sub>⭐ 6.3k · updated 2026-12</sub>
-- **[Amagine3D](https://github.com/amagine-ai/Amagine3D)** — From hardware requirements to editable 3D designs: give a product description, references and key dimensions, and it designs the enclosure and assembly around the internal components as editable source, exportable to STEP, STL and 3MF. <sub>⭐ 6k · updated 2026-10</sub>
+- **[Amagine3D](https://github.com/amagine-ai/Amagine3D)** — From hardware requirements to editable 3D designs: give a product description, references and key dimensions, and it designs the enclosure and assembly around the internal components as editable source, exportable to STEP, STL and 3MF. <sub>⭐ 5.9k · updated 2026-10</sub>
 - **[CADAM](https://github.com/Adam-CAD/CADAM)** — An open-source text-to-CAD web application. <sub>⭐ 5.5k · updated 2026-11</sub>
 - **[build123d](https://github.com/build123d/build123d)** — Another widely used Python CAD programming library, written in a more ordinary Python style than CadQuery. <sub>⭐ 4.1k · updated 2026-12</sub>
-- **[freecad-mcp](https://github.com/neka-nat/freecad-mcp)** — An MCP server for FreeCAD, letting assistants create and inspect models in FreeCAD. <sub>⭐ 3.7k · updated 2026-11</sub>
+- **[freecad-mcp](https://github.com/neka-nat/freecad-mcp)** — An MCP server for FreeCAD, letting assistants create and inspect models in FreeCAD. <sub>⭐ 3.7k · updated 2026-12</sub>
 - **[Multi-Agent-CAD](https://github.com/Pan-Chera/Multi-Agent-CAD)** — MAC, a decoupled multi-agent framework for text-to-CAD generation. <sub>⭐ 1.1k · updated 2026-11</sub>
-- **[cad-skill](https://github.com/flowful-ai/cad-skill)** — A Claude Code skill that writes a parametric CadQuery script for a physical object, exports STL, renders previews and iterates with you, aimed at 3D printing. <sub>⭐ 794 · updated 2026-11</sub>
-- **[freecad-ai](https://github.com/ghbalf/freecad-ai)** — An AI assistant workbench for FreeCAD that generates and runs modeling code from chat, with a review-before-run mode and 50 structured tools; still alpha. <sub>⭐ 654 · updated 2026-12</sub>
-- **[SOMA](https://github.com/Kai-Jungsthoefel/SOMA)** — A desktop app for parametric modeling with an agent: it writes CadQuery, SOMA builds and shows the result, you measure and point at problems, and every version is kept in Git. <sub>⭐ 619 · updated 2026-12</sub>
-- **[Autocad-MCP](https://github.com/U-C4N/Autocad-MCP)** — An AutoCAD MCP server with over 240 tools for drawing in AutoCAD. <sub>⭐ 533 · updated 2026-11</sub>
+- **[cad-skill](https://github.com/flowful-ai/cad-skill)** — A Claude Code skill that writes a parametric CadQuery script for a physical object, exports STL, renders previews and iterates with you, aimed at 3D printing. <sub>⭐ 799 · updated 2026-11</sub>
+- **[freecad-ai](https://github.com/ghbalf/freecad-ai)** — An AI assistant workbench for FreeCAD that generates and runs modeling code from chat, with a review-before-run mode and 50 structured tools; still alpha. <sub>⭐ 657 · updated 2026-12</sub>
+- **[SOMA](https://github.com/Kai-Jungsthoefel/SOMA)** — A desktop app for parametric modeling with an agent: it writes CadQuery, SOMA builds and shows the result, you measure and point at problems, and every version is kept in Git. <sub>⭐ 633 · updated 2026-12</sub>
+- **[Autocad-MCP](https://github.com/U-C4N/Autocad-MCP)** — An AutoCAD MCP server with over 240 tools for drawing in AutoCAD. <sub>⭐ 569 · updated 2026-12</sub>
 - **[openscad-studio](https://github.com/zacharyfmarion/openscad-studio)** — An OpenSCAD editor with an AI copilot, live preview and multi-file projects; runs in the browser with WebAssembly or as a macOS app. <sub>⭐ 257 · updated 2026-11</sub>
-- **[mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** 🆕 — Converts STL, OBJ or PLY meshes of simple mechanical parts into editable CAD: a STEP solid plus CadQuery, OpenSCAD and FreeCAD scripts with named dimensions; local, and an MCP server. <sub>⭐ 190 · updated 2026-12</sub>
-- **[fusion360-mcp-server](https://github.com/faust-machines/fusion360-mcp-server)** — An MCP server for Autodesk Fusion 360 with an add-in that runs the CAD operations inside Fusion; still beta. <sub>⭐ 159 · updated 2026-10</sub>
-- **[AgentSCAD](https://github.com/Kevoyuan/AgentSCAD)** — A local-first AI CAD workspace that turns requests into parametric OpenSCAD and checks dimensions, collisions and clearances with deterministic code instead of the model grading itself. <sub>⭐ 29 · updated 2026-12</sub>
+- **[mesh2cad](https://github.com/emirmrkaljevic/mesh2cad)** — Converts STL, OBJ or PLY meshes of simple mechanical parts into editable CAD: a STEP solid plus CadQuery, OpenSCAD and FreeCAD scripts with named dimensions; local, and an MCP server. <sub>⭐ 191 · updated 2026-12</sub>
+- **[fusion360-mcp-server](https://github.com/faust-machines/fusion360-mcp-server)** — An MCP server for Autodesk Fusion 360 with an add-in that runs the CAD operations inside Fusion; still beta. <sub>⭐ 160 · updated 2026-10</sub>
+- **[AgentSCAD](https://github.com/Kevoyuan/AgentSCAD)** — A local-first AI CAD workspace that turns requests into parametric OpenSCAD and checks dimensions, collisions and clearances with deterministic code instead of the model grading itself. <sub>⭐ 47 · updated 2026-12</sub>
 
 <a id="cat-printing"></a>
 ## AI × 3D printing
 
 From model to printer: printability checks, mesh repair, slicing and sending jobs.
 
-- **[bambu-printer-mcp](https://github.com/DMontgomery40/bambu-printer-mcp)** — An MCP server for Bambu Lab printers: STL manipulation, slicing with BambuStudio or OrcaSlicer, and sending jobs. <sub>⭐ 434 · updated 2026-12</sub>
-- **[Kiln](https://github.com/codeofaxel/Kiln)** — An open-source MCP server for 3D printing: agents design a part, check it will print, slice it and send it to your own printer, with Bambu, Prusa, Creality, OctoPrint and Klipper support and Git-style version history. <sub>⭐ 301 · updated 2026-12</sub>
-- **[Meshwright](https://github.com/GeekatplayStudio/Meshwright)** — Mesh analysis and repair before printing that reports what is wrong, where, what it fixed and how the result measures; also an MCP server. <sub>⭐ 70 · updated 2026-12</sub>
-- **[topopt](https://github.com/chartergroup/topopt)** 🆕 — A topology-optimization MCP server: start from an STL, a sketch or a description, set mounts and loads, and get a light printable STL that carries them; runs locally. <sub>⭐ 32 · updated 2026-10</sub>
+- **[bambu-printer-mcp](https://github.com/DMontgomery40/bambu-printer-mcp)** — An MCP server for Bambu Lab printers: STL manipulation, slicing with BambuStudio or OrcaSlicer, and sending jobs. <sub>⭐ 450 · updated 2026-12</sub>
+- **[Kiln](https://github.com/codeofaxel/Kiln)** — An open-source MCP server for 3D printing: agents design a part, check it will print, slice it and send it to your own printer, with Bambu, Prusa, Creality, OctoPrint and Klipper support and Git-style version history. <sub>⭐ 308 · updated 2026-12</sub>
+- **[Meshwright](https://github.com/GeekatplayStudio/Meshwright)** — Mesh analysis and repair before printing that reports what is wrong, where, what it fixed and how the result measures; also an MCP server. <sub>⭐ 71 · updated 2026-12</sub>
+- **[topopt](https://github.com/chartergroup/topopt)** 🆕 — A topology-optimization MCP server: start from an STL, a sketch or a description, set mounts and loads, and get a light printable STL that carries them; runs locally. <sub>⭐ 33 · updated 2026-10</sub>
 
 <a id="cat-generate"></a>
 ## Image-to-3D and text-to-3D
@@ -119,62 +119,62 @@ From model to printer: printability checks, mesh repair, slicing and sending job
 Generate a mesh and textures from a picture or a sentence. Good for game props, characters and concept models, not for parts that need exact dimensions.
 
 - **[Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2)** 💤 — Tencent Hunyuan3D 2.0, a high-resolution 3D asset generator that creates the shape first and then the texture. <sub>⭐ 15.8k · updated 2025-10</sub>
-- **[TRELLIS](https://github.com/microsoft/TRELLIS)** — Microsoft TRELLIS, which generates 3D assets from images or text through structured 3D latents, as meshes, Gaussians or radiance fields. <sub>⭐ 14.5k · updated 2026-10</sub>
-- **[TRELLIS.2](https://github.com/microsoft/TRELLIS.2)** — The second generation of TRELLIS, built on native and compact structured latents for higher-fidelity output. <sub>⭐ 13.6k · updated 2026-07</sub>
+- **[TRELLIS](https://github.com/microsoft/TRELLIS)** — Microsoft TRELLIS, which generates 3D assets from images or text through structured 3D latents, as meshes, Gaussians or radiance fields. <sub>⭐ 14.6k · updated 2026-10</sub>
+- **[TRELLIS.2](https://github.com/microsoft/TRELLIS.2)** — The second generation of TRELLIS, built on native and compact structured latents for higher-fidelity output. <sub>⭐ 13.7k · updated 2026-07</sub>
 - **[modly](https://github.com/lightningpixel/modly)** — A desktop app that turns photos into 3D models with open models on your own GPU, for Windows, Linux and Apple Silicon Macs. <sub>⭐ 9k · updated 2026-12</sub>
-- **[TripoSR](https://github.com/VAST-AI-Research/TripoSR)** — VAST and Stability AI's fast single-image reconstruction model that produces a mesh from one image in seconds. <sub>⭐ 7.6k · updated 2026-06</sub>
+- **[TripoSR](https://github.com/VAST-AI-Research/TripoSR)** — VAST and Stability AI's fast single-image reconstruction model that produces a mesh from one image in seconds. <sub>⭐ 7.7k · updated 2026-06</sub>
 - **[Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)** 💤 — Hunyuan3D 2.1, which generates 3D assets with production-ready PBR materials from images. <sub>⭐ 4.7k · updated 2025-10</sub>
 - **[HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0)** — Generates explorable, interactive 3D worlds from words or pixels. <sub>⭐ 3k · updated 2026-04</sub>
 - **[TripoSG](https://github.com/VAST-AI-Research/TripoSG)** 💤 — VAST's high-fidelity 3D shape synthesis with a large rectified-flow model. <sub>⭐ 2k · updated 2025-04</sub>
 - **[stable-fast-3d](https://github.com/Stability-AI/stable-fast-3d)** 💤 — Stability AI's single-image-to-3D model that outputs a UV-unwrapped, textured mesh in about half a second. <sub>⭐ 2k · updated 2025-01</sub>
 - **[AssetFurnace](https://github.com/Bingeljell/image-to-3dlab)** — One sentence in, a rigged and animated game character out, on your own Apple Silicon Mac or NVIDIA PC, with each asset's licence recorded; an optional paid cloud exists, the app stays free and open source. <sub>⭐ 1.4k · updated 2026-12</sub>
 - **[Roblox/cube](https://github.com/Roblox/cube)** — Roblox's foundation model for 3D; CubePart (May 2026) generates objects with part-level control from a parts schema you define. <sub>⭐ 1.4k · updated 2026-05</sub>
-- **[ComfyUI-Trellis2](https://github.com/visualbruno/ComfyUI-Trellis2)** — ComfyUI nodes for TRELLIS.2. <sub>⭐ 903 · updated 2026-12</sub>
-- **[trellis.cpp](https://github.com/pwilkin/trellis.cpp)** — TRELLIS.2 image-to-3D in C++/GGML with CUDA and Vulkan and a resident HTTP server. <sub>⭐ 429 · updated 2026-11</sub>
-- **[TRELLIS-Studio](https://github.com/yoslo59/TRELLIS-Studio)** 🆕 — A local 3D asset studio built on TRELLIS.2 and UniRig: generate characters, props and architecture, refine and rig them, and export to Blender, Unity or Unreal; ships a Windows installer. <sub>⭐ 409 · updated 2026-12</sub>
+- **[ComfyUI-Trellis2](https://github.com/visualbruno/ComfyUI-Trellis2)** — ComfyUI nodes for TRELLIS.2. <sub>⭐ 907 · updated 2026-12</sub>
+- **[trellis.cpp](https://github.com/pwilkin/trellis.cpp)** — TRELLIS.2 image-to-3D in C++/GGML with CUDA and Vulkan and a resident HTTP server. <sub>⭐ 432 · updated 2026-12</sub>
+- **[TRELLIS-Studio](https://github.com/yoslo59/TRELLIS-Studio)** 🆕 — A local 3D asset studio built on TRELLIS.2 and UniRig: generate characters, props and architecture, refine and rig them, and export to Blender, Unity or Unreal; ships a Windows installer. <sub>⭐ 431 · updated 2026-12</sub>
 
 <a id="cat-engines"></a>
 ## Game engines × AI
 
 Let assistants build scenes, write scripts and run tests inside the Unity, Godot and Unreal editors.
 
-- **[CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)** — An MCP bridge between AI assistants and the Unity Editor for managing assets, scenes and scripts. <sub>⭐ 16.6k · updated 2026-11</sub>
-- **[godot-mcp](https://github.com/Coding-Solo/godot-mcp)** — An MCP server for Godot that launches the editor, runs projects and captures debug output. <sub>⭐ 7k · updated 2026-04</sub>
-- **[opengame](https://github.com/nexu-io/opengame)** 🆕 — A game agent that has Claude Code, Codex or DeepSeek drive Unity and Unreal to build 3D games and mini-games, with 25 playable templates. <sub>⭐ 6.7k · updated 2026-12</sub>
+- **[CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)** — An MCP bridge between AI assistants and the Unity Editor for managing assets, scenes and scripts. <sub>⭐ 16.7k · updated 2026-12</sub>
+- **[godot-mcp](https://github.com/Coding-Solo/godot-mcp)** — An MCP server for Godot that launches the editor, runs projects and captures debug output. <sub>⭐ 7.1k · updated 2026-04</sub>
+- **[opengame](https://github.com/nexu-io/opengame)** 🆕 — A game agent that has Claude Code, Codex or DeepSeek drive Unity and Unreal to build 3D games and mini-games, with 25 playable templates. <sub>⭐ 6.9k · updated 2026-12</sub>
 - **[IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP)** — AI skills, MCP tools and a CLI for Unity covering the full develop-and-test loop. <sub>⭐ 4.8k · updated 2026-12</sub>
-- **[godot-ai](https://github.com/hi-godot/godot-ai)** — Connects MCP clients to a live Godot editor with 46 tools and 120+ operations for scenes, nodes, scripts, signals, UI, materials, animation and particles; needs Godot 4.7+. <sub>⭐ 4k · updated 2026-12</sub>
+- **[godot-ai](https://github.com/hi-godot/godot-ai)** — Connects MCP clients to a live Godot editor with 46 tools and 120+ operations for scenes, nodes, scripts, signals, UI, materials, animation and particles; needs Godot 4.7+. <sub>⭐ 4.1k · updated 2026-12</sub>
 - **[chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp)** 💤 — An early Unreal Engine MCP server letting Cursor or Claude Desktop control Unreal in natural language. <sub>⭐ 2.2k · updated 2025-04</sub>
 - **[ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp)** — A more comprehensive, actively maintained Unreal Engine MCP server. <sub>⭐ 1.1k · updated 2026-12</sub>
-- **[genex-desktop](https://github.com/genex-games/genex-desktop)** — A desktop app for AI-native game dev where agents set up Unreal, Unity or Godot, build the game and play-test it; early, with a Windows preview. <sub>⭐ 944 · updated 2026-12</sub>
+- **[genex-desktop](https://github.com/genex-games/genex-desktop)** — A desktop app for AI-native game dev where agents set up Unreal, Unity or Godot, build the game and play-test it; early, with a Windows preview. <sub>⭐ 953 · updated 2026-12</sub>
 
 <a id="cat-animation"></a>
 ## Rigging and motion
 
 Rig generated models or pull motion from video.
 
-- **[UniRig](https://github.com/VAST-AI-Research/UniRig)** — One model that rigs diverse characters, creatures and shapes automatically (SIGGRAPH 2025). <sub>⭐ 2.5k · updated 2026-06</sub>
-- **[GVHMR](https://github.com/zju3dv/GVHMR)** — Recovers world-grounded human motion from ordinary video, from Zhejiang University. <sub>⭐ 2.4k · updated 2026-09</sub>
-- **[mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap)** — Turns a locked-camera video, filmed or AI-generated, into clean animation on Mixamo characters, including two fighters, with every stage scriptable by an agent. <sub>⭐ 491 · updated 2026-09</sub>
+- **[UniRig](https://github.com/VAST-AI-Research/UniRig)** — One model that rigs diverse characters, creatures and shapes automatically (SIGGRAPH 2025). <sub>⭐ 2.6k · updated 2026-06</sub>
+- **[GVHMR](https://github.com/zju3dv/GVHMR)** — Recovers world-grounded human motion from ordinary video, from Zhejiang University. <sub>⭐ 2.4k · updated 2026-12</sub>
+- **[mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap)** — Turns a locked-camera video, filmed or AI-generated, into clean animation on Mixamo characters, including two fighters, with every stage scriptable by an agent. <sub>⭐ 492 · updated 2026-09</sub>
 
 <a id="cat-research"></a>
 ## Benchmarks, datasets and references
 
 Benchmarks and datasets that measure AI modeling, plus procedural graphics references for agents.
 
-- **[glsl-studies](https://github.com/gokayfem/glsl-studies)** 🆕 — 547 procedural GLSL studies for WebGL2, from woven cloth and fur to terrain and atmospheric optics, each with source and a preview; a handy reference for agents writing shaders. <sub>⭐ 1.5k · updated 2026-12</sub>
-- **[Text2CAD](https://github.com/SadilKhan/Text2CAD)** 💤 — Generates sequential CAD designs from text prompts graded from beginner to expert (NeurIPS 2024 Spotlight). <sub>⭐ 503 · updated 2025-05</sub>
-- **[cad-recode](https://github.com/filaPro/cad-recode)** 💤 — Reverse-engineers CAD code from point clouds (ICCV 2025). <sub>⭐ 287 · updated 2025-11</sub>
+- **[glsl-studies](https://github.com/gokayfem/glsl-studies)** 🆕 — 547 procedural GLSL studies for WebGL2, from woven cloth and fur to terrain and atmospheric optics, each with source and a preview; a handy reference for agents writing shaders. <sub>⭐ 1.9k · updated 2026-12</sub>
+- **[Text2CAD](https://github.com/SadilKhan/Text2CAD)** 💤 — Generates sequential CAD designs from text prompts graded from beginner to expert (NeurIPS 2024 Spotlight). <sub>⭐ 506 · updated 2025-05</sub>
+- **[cad-recode](https://github.com/filaPro/cad-recode)** 💤 — Reverse-engineers CAD code from point clouds (ICCV 2025). <sub>⭐ 288 · updated 2025-11</sub>
 - **[Text-to-CadQuery](https://github.com/Text-to-CadQuery/Text-to-CadQuery)** — Generates executable CadQuery programs straight from text, with a dataset of about 176K scripts, fine-tuned models and a B-rep validation pipeline (IEEE T-ASE 2026). <sub>⭐ 129 · updated 2026-11</sub>
-- **[BlenderGym-Open](https://github.com/richard-guyunqi/BlenderGym-Open)** 💤 — BlenderGym, a benchmark for vision-language model systems on 3D graphics editing in Blender (CVPR 2025 Highlight). <sub>⭐ 50 · updated 2025-07</sub>
+- **[BlenderGym-Open](https://github.com/richard-guyunqi/BlenderGym-Open)** 💤 — BlenderGym, a benchmark for vision-language model systems on 3D graphics editing in Blender (CVPR 2025 Highlight). <sub>⭐ 52 · updated 2025-07</sub>
 - **[3DCodeBench](https://arxiv.org/abs/2606.01057)** — A benchmark from Google and USC testing 12 vision-language models on turning text and images into Blender modeling code, with 26K prompt, code and 3D object triplets.
 
 <a id="related"></a>
 ## Related lists
 
-- [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) — The largest list of Blender add-ons, AI/MCP tools and tutorials. <sub>⭐ 7.9k</sub>
-- [zhuyansen/awesome-3d-skills](https://github.com/zhuyansen/awesome-3d-skills) — MCP servers and skills for agents working in Blender, Unity, Godot and Unreal. <sub>⭐ 30</sub>
-- [mlightcad/awesome-cad-agent](https://github.com/mlightcad/awesome-cad-agent) — Open-source CAD MCP servers, agents and skills. <sub>⭐ 25</sub>
-- [mlightcad/awesome-cad](https://github.com/mlightcad/awesome-cad) — Open-source CAD software and libraries. <sub>⭐ 262</sub>
+- [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) — The largest list of Blender add-ons, AI/MCP tools and tutorials. <sub>⭐ 8k</sub>
+- [zhuyansen/awesome-3d-skills](https://github.com/zhuyansen/awesome-3d-skills) — MCP servers and skills for agents working in Blender, Unity, Godot and Unreal. <sub>⭐ 32</sub>
+- [mlightcad/awesome-cad-agent](https://github.com/mlightcad/awesome-cad-agent) — Open-source CAD MCP servers, agents and skills. <sub>⭐ 26</sub>
+- [mlightcad/awesome-cad](https://github.com/mlightcad/awesome-cad) — Open-source CAD software and libraries. <sub>⭐ 264</sub>
 - [hzxie/Awesome-3D-Scene-Generation](https://github.com/hzxie/Awesome-3D-Scene-Generation) — 3D scene generation papers (IJCV 2026). <sub>⭐ 1.1k</sub>
 - [DU8866-nice/lurescan](https://github.com/DU8866-nice/lurescan) — Checks whether a GitHub repo is a malware lure before you run anything; every repo here was scanned with it (by the author of this list). <sub>⭐ 1</sub>
 
