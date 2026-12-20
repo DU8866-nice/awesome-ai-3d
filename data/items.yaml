@@ -33,6 +33,9 @@ categories:
       - repo: wrong-nebula/sculta
         zh: "纯 Rust 写的无界面 3D 建模引擎，原生版约 1.7 MB、WASM 版约 0.8 MB，提供命令行、WASM 和 MCP 三种用法，可以导出 STEP、3MF、glTF。"
         en: "A headless pure-Rust 3D modeling engine (about 1.7 MB native, 0.8 MB WASM) with a CLI, WASM build and MCP server; exports STEP, 3MF and glTF."
+      - repo: Bndrwe/bob
+        zh: "给 agent 用的 3D 建模、灯光和渲染引擎，只有一个约 1 MB、没有依赖的程序：agent 写一段 Bob 脚本，读它返回的检查结果自己修错，最后交出模型、图片或视频；文件也能在 Blender 里打开手改。"
+        en: "A 3D modeling, lighting and rendering engine for agents in one ~1 MB dependency-free binary: the agent writes a short Bob script, reads the checks it returns, fixes its own mistakes and hands over a model, picture or video; files open in Blender for hand edits."
       - repo: img2threejs/img2threejs
         zh: "把参考图变成 GLB 模型：默认只用代码写出程序化的 Three.js 模型；接上图生 3D 服务和 Blender 后可以出带贴图的写实模型（这条路线要付费的 Tripo 账号）。"
         en: "Turns a reference image into a GLB model: code-only procedural Three.js by default, or a textured model through an image-to-3D service and Blender (the textured path needs a paid Tripo account)."
@@ -64,6 +67,12 @@ categories:
         pin: true
         zh: "Blender 官方（Blender Lab）出的 MCP 服务，也是 Claude 里 Blender 连接器背后的那个；侧重读场景、查文档、调试和写脚本，需要 Blender 5.1 以上。"
         en: "The official MCP server from Blender Lab and the one behind Claude's Blender connector; aimed at scene analysis, docs, debugging and scripting. Needs Blender 5.1 or newer."
+      - repo: TiElixir/blender-anything
+        zh: "给编程 agent 一段手机拍的真实场景视频，它算出相机位置、量出尺寸，按真实大小在 Blender 里重建并匹配灯光，还会告诉你哪些是量的、哪些是猜的。"
+        en: "Give a coding agent a phone video of a real place and it solves the camera, measures the scene, rebuilds it in Blender at real size, matches the light and tells you what it measured versus guessed."
+      - repo: voyager-so/physika
+        zh: "给 agent 用的免费开源物理引擎，先从 Blender 做起：跟 Claude Code 等 agent 描述一个破坏镜头，它在 Blender 里搭场景、烘焙、看帧再修；在 8 个测试场景里烘焙速度是 Blender 自带刚体求解器的 2.4 到 21.9 倍。"
+        en: "A free, open-source physics engine for agents, starting in Blender: describe a destruction shot to Claude Code or another agent and it builds, bakes, checks the frames and fixes them; across eight benchmark scenes it baked 2.4× to 21.9× faster than Blender's built-in rigid body solver."
       - repo: ahujasid/mcp-for-blender
         zh: "最早也最流行的社区版 Blender MCP（原名 blender-mcp）：装一个插件，让任意大模型操作正在运行的 Blender。"
         en: "The original and most popular community Blender MCP (formerly blender-mcp): one add-on lets any LLM control a running Blender."
