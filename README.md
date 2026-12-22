@@ -135,6 +135,7 @@ Blender 插件和 MCP 是最近钓鱼仓库最爱用的伪装之一。11 月 17 
 - **[ComfyUI-Trellis2](https://github.com/visualbruno/ComfyUI-Trellis2)** — 在 ComfyUI 里用 TRELLIS.2 的节点。 <sub>⭐ 911 · 更新于 2026-12</sub>
 - **[TRELLIS-Studio](https://github.com/yoslo59/TRELLIS-Studio)** 🆕 — 基于 TRELLIS.2 和 UniRig 的本地 3D 资产工作室：生成角色、道具和建筑，调材质、绑骨，再导出到 Blender、Unity、Unreal；有 Windows 安装包。 <sub>⭐ 450 · 更新于 2026-12</sub>
 - **[trellis.cpp](https://github.com/pwilkin/trellis.cpp)** — TRELLIS.2 图生 3D 的 C++/GGML 实现，支持 CUDA 和 Vulkan，自带常驻 HTTP 服务。 <sub>⭐ 443 · 更新于 2026-12</sub>
+- **[ComfyUI-APIMODELS-3D](https://github.com/apimodels/ComfyUI-APIMODELS-3D)** 🆕 — 零本地显存的 ComfyUI 3D 节点包（MIT 开源，同时也已合入 [ComfyUI-APIMODELS](https://github.com/apimodels/ComfyUI-APIMODELS)）：通过统一 API 调用腾讯混元 3D 3.6 / 3.6 Flash、Tripo H3.5 / H3.1 / P1 / P2 和字节 Seed3D 3.0，支持文生/多视图图生 3D 与 8K PBR，直接导出 GLB/OBJ/FBX/USDZ/3MF/STL 到 `output/3d/`。 <sub>更新于 2026-12</sub>
 
 <a id="cat-engines"></a>
 ## 游戏引擎 × AI
