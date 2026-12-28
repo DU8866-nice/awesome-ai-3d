@@ -2,71 +2,71 @@
  "Adam-CAD/CADAM": {
   "archived": false,
   "created": "2025-09-01",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-3.0",
-  "pushed": "2026-12-16",
-  "stars": 5532
+  "pushed": "2026-12-22",
+  "stars": 5558
  },
  "Bingeljell/image-to-3dlab": {
   "archived": false,
   "created": "2026-08-02",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-16",
-  "stars": 1495
+  "pushed": "2026-12-26",
+  "stars": 1568
  },
  "Bndrwe/bob": {
   "archived": false,
   "created": "2026-12-18",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-21",
-  "stars": 2616
+  "pushed": "2026-12-28",
+  "stars": 4492
  },
  "CadQuery/cadquery": {
   "archived": false,
   "created": "2018-10-28",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
-  "pushed": "2026-12-20",
-  "stars": 6346
+  "pushed": "2026-12-21",
+  "stars": 6487
  },
  "ChiR24/Unreal_mcp": {
   "archived": false,
   "created": "2025-09-07",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-21",
-  "stars": 1117
+  "pushed": "2026-12-28",
+  "stars": 1182
  },
  "Coding-Solo/godot-mcp": {
   "archived": false,
   "created": "2025-02-26",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-04-16",
-  "stars": 7216
+  "stars": 7402
  },
  "CoplayDev/unity-mcp": {
   "archived": false,
   "created": "2025-03-18",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-15",
-  "stars": 16862
+  "pushed": "2026-12-28",
+  "stars": 17104
  },
  "DMontgomery40/bambu-printer-mcp": {
   "archived": false,
   "created": "2026-03-16",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-2.0",
-  "pushed": "2026-12-20",
-  "stars": 527
+  "pushed": "2026-12-28",
+  "stars": 568
  },
  "DU8866-nice/lurescan": {
   "archived": false,
   "created": "2026-11-23",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-11-23",
   "stars": 1
@@ -74,215 +74,215 @@
  "EL4CTEO/blender-skills": {
   "archived": false,
   "created": "2026-10-14",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-16",
-  "stars": 6984
+  "pushed": "2026-12-26",
+  "stars": 7942
  },
  "EL4CTEO/rust-blender-mcp": {
   "archived": false,
   "created": "2026-12-03",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-18",
-  "stars": 1672
+  "pushed": "2026-12-23",
+  "stars": 1799
  },
  "GeekatplayStudio/Meshwright": {
   "archived": false,
   "created": "2026-08-21",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
-  "pushed": "2026-12-19",
-  "stars": 76
+  "pushed": "2026-12-25",
+  "stars": 82
  },
  "IvanMurzak/Unity-MCP": {
   "archived": false,
   "created": "2025-04-02",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-20",
-  "stars": 4878
+  "pushed": "2026-12-28",
+  "stars": 4905
  },
  "Kai-Jungsthoefel/SOMA": {
   "archived": false,
   "created": "2026-10-10",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-3.0",
   "pushed": "2026-12-18",
-  "stars": 640
+  "stars": 652
  },
  "Kevoyuan/AgentSCAD": {
   "archived": false,
   "created": "2026-04-25",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-21",
-  "stars": 49
+  "pushed": "2026-12-26",
+  "stars": 51
  },
  "Pan-Chera/Multi-Agent-CAD": {
   "archived": false,
   "created": "2026-07-30",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-11-04",
-  "stars": 1121
+  "stars": 1143
  },
  "PhySpace/SimpleCADAPI": {
   "archived": false,
   "created": "2025-06-30",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-19",
-  "stars": 212
+  "pushed": "2026-12-21",
+  "stars": 220
  },
  "Roblox/cube": {
   "archived": false,
   "created": "2025-03-11",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2026-05-28",
-  "stars": 1381
+  "stars": 1395
  },
  "SadilKhan/Text2CAD": {
   "archived": false,
   "created": "2024-09-17",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2025-05-15",
-  "stars": 509
+  "stars": 511
  },
  "SpatiaOS/Procedura": {
   "archived": false,
   "created": "2026-08-27",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-10-20",
-  "stars": 512
+  "stars": 515
  },
  "Stability-AI/stable-fast-3d": {
   "archived": false,
   "created": "2024-07-17",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2025-01-22",
-  "stars": 2030
+  "stars": 2066
  },
  "Tencent-Hunyuan/Hunyuan3D-2": {
   "archived": false,
   "created": "2025-01-21",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2025-10-28",
-  "stars": 15993
+  "stars": 16190
  },
  "Tencent-Hunyuan/Hunyuan3D-2.1": {
   "archived": false,
   "created": "2025-06-13",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
-  "pushed": "2025-10-17",
-  "stars": 4816
+  "pushed": "2026-12-23",
+  "stars": 4944
  },
  "Tencent-Hunyuan/HunyuanWorld-1.0": {
   "archived": false,
   "created": "2025-07-18",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2026-04-15",
-  "stars": 3050
+  "stars": 3070
  },
  "Text-to-CadQuery/Text-to-CadQuery": {
   "archived": false,
   "created": "2025-05-10",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2026-11-28",
-  "stars": 131
+  "stars": 133
  },
  "TiElixir/blender-anything": {
   "archived": false,
   "created": "2026-12-16",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-21",
-  "stars": 1726
+  "pushed": "2026-12-26",
+  "stars": 2642
  },
  "U-C4N/Autocad-MCP": {
   "archived": false,
   "created": "2026-04-27",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-11",
-  "stars": 663
+  "pushed": "2026-12-22",
+  "stars": 740
  },
  "VAST-AI-Research/TripoSG": {
   "archived": false,
   "created": "2025-03-24",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2025-04-18",
-  "stars": 2042
+  "pushed": "2026-12-24",
+  "stars": 2111
  },
  "VAST-AI-Research/TripoSR": {
   "archived": false,
   "created": "2024-02-07",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-06-04",
-  "stars": 7747
+  "stars": 7834
  },
  "VAST-AI-Research/UniRig": {
   "archived": false,
   "created": "2025-04-08",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-06-04",
-  "stars": 2749
+  "stars": 2957
  },
  "agmmnn/awesome-blender": {
   "archived": false,
   "created": "2020-01-19",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "CC0-1.0",
-  "pushed": "2026-12-21",
-  "stars": 8108
+  "pushed": "2026-12-27",
+  "stars": 8210
  },
  "ahujasid/mcp-for-blender": {
   "archived": false,
   "created": "2025-03-07",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-3.0",
   "pushed": "2026-12-21",
-  "stars": 40411
+  "stars": 42042
  },
  "amagine-ai/Amagine3D": {
   "archived": false,
   "created": "2026-08-19",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-10-22",
-  "stars": 5937
+  "stars": 5908
  },
  "arjun988/blender-skills": {
   "archived": false,
   "created": "2026-07-05",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-10",
-  "stars": 8876
+  "pushed": "2026-12-27",
+  "stars": 10021
  },
  "build123d/build123d": {
   "archived": false,
   "created": "2022-07-05",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-20",
-  "stars": 4218
+  "pushed": "2026-12-27",
+  "stars": 4347
  },
  "chartergroup/topopt": {
   "archived": false,
   "created": "2026-10-29",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-10-29",
   "stars": 34
@@ -290,199 +290,199 @@
  "chongdashu/unreal-mcp": {
   "archived": false,
   "created": "2025-03-28",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2025-04-22",
-  "stars": 2183
+  "stars": 2210
  },
  "codeofaxel/Kiln": {
   "archived": false,
   "created": "2026-02-10",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "AGPL-3.0",
-  "pushed": "2026-12-20",
-  "stars": 314
+  "pushed": "2026-12-28",
+  "stars": 336
  },
  "codepawl/crucible": {
   "archived": false,
   "created": "2026-10-08",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-21",
-  "stars": 1231
+  "pushed": "2026-12-26",
+  "stars": 1249
  },
  "earthtojake/text-to-cad": {
   "archived": false,
   "created": "2026-04-22",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-21",
-  "stars": 29165
+  "pushed": "2026-12-24",
+  "stars": 29470
  },
  "elithril/blender-kiln": {
   "archived": false,
   "created": "2026-04-01",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-11-23",
-  "stars": 284
+  "stars": 295
  },
  "emirmrkaljevic/mesh2cad": {
   "archived": false,
   "created": "2026-10-13",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-20",
-  "stars": 197
+  "pushed": "2026-12-28",
+  "stars": 202
  },
  "faust-machines/fusion360-mcp-server": {
   "archived": false,
   "created": "2026-02-02",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-10-06",
-  "stars": 161
+  "stars": 163
  },
  "filaPro/cad-recode": {
   "archived": false,
   "created": "2024-12-18",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2025-11-16",
-  "stars": 291
+  "stars": 292
  },
  "flowful-ai/cad-skill": {
   "archived": false,
   "created": "2026-02-10",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2026-11-09",
-  "stars": 809
+  "stars": 818
  },
  "genex-games/genex-desktop": {
   "archived": false,
   "created": "2026-10-02",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-21",
-  "stars": 971
+  "pushed": "2026-12-27",
+  "stars": 1021
  },
  "ghbalf/freecad-ai": {
   "archived": false,
   "created": "2026-02-20",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "LGPL-2.1",
-  "pushed": "2026-12-19",
-  "stars": 666
+  "pushed": "2026-12-27",
+  "stars": 681
  },
  "gokayfem/glsl-studies": {
   "archived": false,
   "created": "2026-11-27",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-14",
-  "stars": 2252
+  "stars": 2383
  },
  "hi-godot/godot-ai": {
   "archived": false,
   "created": "2026-04-12",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-20",
-  "stars": 4232
+  "pushed": "2026-12-28",
+  "stars": 4405
  },
  "hzxie/Awesome-3D-Scene-Generation": {
   "archived": false,
   "created": "2025-02-06",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2026-12-03",
-  "stars": 1128
+  "stars": 1131
  },
  "img2threejs/img2threejs": {
   "archived": false,
   "created": "2026-07-15",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-21",
-  "stars": 23519
+  "pushed": "2026-12-28",
+  "stars": 24079
  },
  "lightningpixel/modly": {
   "archived": false,
   "created": "2026-03-17",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-09",
-  "stars": 9108
+  "pushed": "2026-12-21",
+  "stars": 9254
  },
  "microsoft/TRELLIS": {
   "archived": false,
   "created": "2024-12-02",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-10-27",
-  "stars": 14638
+  "stars": 14733
  },
  "microsoft/TRELLIS.2": {
   "archived": false,
   "created": "2025-11-26",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-07-10",
-  "stars": 13860
+  "stars": 14105
  },
  "mifsopo1/MifBlender": {
   "archived": false,
   "created": "2026-11-09",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
-  "pushed": "2026-12-20",
-  "stars": 392
+  "pushed": "2026-12-27",
+  "stars": 427
  },
  "mlightcad/awesome-cad": {
   "archived": false,
   "created": "2026-01-01",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-19",
-  "stars": 271
+  "stars": 286
  },
  "mlightcad/awesome-cad-agent": {
   "archived": false,
   "created": "2026-11-06",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2026-12-08",
-  "stars": 32
+  "stars": 40
  },
  "neka-nat/freecad-mcp": {
   "archived": false,
   "created": "2023-11-25",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-14",
-  "stars": 3825
+  "pushed": "2026-12-24",
+  "stars": 3912
  },
  "nexu-io/opengame": {
   "archived": false,
   "created": "2026-11-25",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
-  "pushed": "2026-12-21",
-  "stars": 7361
+  "pushed": "2026-12-28",
+  "stars": 7928
  },
  "pwilkin/trellis.cpp": {
   "archived": false,
   "created": "2026-06-28",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-14",
-  "stars": 443
+  "stars": 457
  },
  "richard-guyunqi/BlenderGym-Open": {
   "archived": false,
   "created": "2025-04-10",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": null,
   "pushed": "2025-07-08",
   "stars": 52
@@ -490,79 +490,79 @@
  "rtmandreyev/construct": {
   "archived": false,
   "created": "2026-10-24",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "Apache-2.0",
   "pushed": "2026-12-20",
-  "stars": 218
+  "stars": 227
  },
  "scenario-labs/blender-plugin": {
   "archived": false,
   "created": "2026-08-30",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-3.0",
-  "pushed": "2026-12-18",
-  "stars": 2040
+  "pushed": "2026-12-28",
+  "stars": 2150
  },
  "scenario-labs/skills": {
   "archived": false,
   "created": "2026-08-12",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
-  "pushed": "2026-12-20",
-  "stars": 5338
+  "pushed": "2026-12-28",
+  "stars": 6154
  },
  "sixtysevenlf/dsh-blender-plugin": {
   "archived": false,
   "created": "2026-09-13",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "BSD-3-Clause",
-  "pushed": "2026-12-21",
-  "stars": 2571
+  "pushed": "2026-12-28",
+  "stars": 2637
  },
  "squall01337/mixamo-llm-mocap": {
   "archived": false,
   "created": "2026-08-17",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2026-09-26",
-  "stars": 500
+  "stars": 510
  },
  "visualbruno/ComfyUI-Trellis2": {
   "archived": false,
   "created": "2025-12-17",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-20",
-  "stars": 911
+  "stars": 912
  },
  "voyager-so/physika": {
   "archived": false,
   "created": "2026-12-16",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
-  "pushed": "2026-12-20",
-  "stars": 595
+  "pushed": "2026-12-28",
+  "stars": 746
  },
  "wrong-nebula/sculta": {
   "archived": false,
   "created": "2026-12-02",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-3.0",
-  "pushed": "2026-12-21",
-  "stars": 34660
+  "pushed": "2026-12-28",
+  "stars": 40871
  },
  "yoslo59/TRELLIS-Studio": {
   "archived": false,
   "created": "2026-11-04",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "MIT",
   "pushed": "2026-12-18",
-  "stars": 450
+  "stars": 468
  },
  "zacharyfmarion/openscad-studio": {
   "archived": false,
   "created": "2025-10-14",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "GPL-2.0",
   "pushed": "2026-11-13",
   "stars": 257
@@ -570,17 +570,17 @@
  "zhuyansen/awesome-3d-skills": {
   "archived": false,
   "created": "2026-11-07",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
-  "pushed": "2026-12-20",
-  "stars": 47
+  "pushed": "2026-12-27",
+  "stars": 66
  },
  "zju3dv/GVHMR": {
   "archived": false,
   "created": "2024-09-04",
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "license": "NOASSERTION",
   "pushed": "2026-12-14",
-  "stars": 2413
+  "stars": 2439
  }
 }
